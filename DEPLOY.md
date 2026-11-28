@@ -31,7 +31,7 @@ git push -u origin main
 
 Every push to `main` redeploys automatically, and other branches get preview URLs.
 
-## 5. Connect novustalent.co (pending)
+## 5. Connect novustalent.co (done Nov 2026)
 Status: `novustalent.co` and `www.novustalent.co` are already added in Vercel (Project → Settings → Domains). They show
 "Invalid Configuration" until the DNS records below exist. That's harmless; the site keeps working at
 https://novus-website-ochre.vercel.app.

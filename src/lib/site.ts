@@ -1,6 +1,6 @@
 export const site = {
   name: "Novus Talent Company",
-  url: "https://novustalent.co",
+  url: "https://www.novustalent.co",
   oneLiner:
     "Novus is an infrastructure talent company. We find the engineers, builders and technicians behind America's infrastructure, and we only get paid when they stay.",
   tagline: "Building better futures, together.",
